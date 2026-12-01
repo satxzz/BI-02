@@ -1,17 +1,12 @@
+# Satzz Store | Retail Product & Customer Analytics
 
-# BI 02 | Satzz Store - Product & Customer Analytics Dashboard
+An interactive retail business intelligence dashboard developed using **Microsoft Power BI**. The project explores product contribution, customer behaviour, revenue trends and profitability through an organised, multi-page report.
 
-## 1. Project Overview
+## Project objective
 
-Satzz Store is an interactive Business Intelligence project developed using Microsoft Power BI to analyse retail business performance, product contribution, customer behaviour, revenue trends, and profitability.
+Transform retail data into meaningful business insights and provide stakeholders with an interactive way to explore performance across products, customers, membership groups and locations.
 
-The objective of this project is to convert raw retail data into meaningful business insights through data transformation, analytical modelling, DAX calculations and interactive visualisations.
-
-The dashboard is designed to help business stakeholders explore performance across multiple dimensions and identify patterns that can support data-driven decisions.
-
-## 2. Business Objectives
-
-This project aims to answer key business questions:
+## Business questions
 
 - Which products and categories contribute most to business performance?
 - How does revenue vary across product price tiers?
@@ -19,97 +14,73 @@ This project aims to answer key business questions:
 - How do membership types influence customer contribution?
 - Which geographical regions contribute significantly to sales?
 - How do product performance and customer activity change over time?
-- What is the relationship between pricing, discounts and profitability?
+- How do pricing, discounts and profitability relate?
 
-## 3. Tools & Technologies
+## Dashboard structure
 
-- Microsoft Power BI
-- Power Query
-- DAX (Data Analysis Expressions)
-- Data Modelling
-- Data Transformation
-- Data Visualization
-- Bookmarks and Interactive Navigation
+### 1. Business overview
 
-## 4. Dashboard Structure & Analysis
-
-### Page 1: Business Overview
-
-Provides a consolidated view of overall retail performance through business KPIs and customer insights.
-
-Key analysis:
-- Executive-level business performance indicators
+A consolidated view of business performance, including:
+- Executive-level performance indicators
 - Top-performing products
-- Retail price vs. discounted price comparison
+- Retail price and discounted price comparison
 - Revenue contribution by product price tier
-- Profitability analysis across price tiers
-- Product margin analysis
+- Profitability and product margin analysis
 - Customer distribution by membership type
 - Customer segmentation by gender and age group
 
-### Page 2: Product Performance
+### 2. Product performance
 
-Focuses on product-level performance and operational trends.
-
-Key analysis:
+Product-level performance and operational trends:
 - Current-month transaction and return metrics
-- Geographical distribution through map visualisation
+- Geographic distribution
 - Decomposition tree for exploring performance drivers
-- Performance against target using a gauge visual
+- Performance against target
 - Weekly performance trends
-- Top 30 products based on performance
+- Top 30 products by performance
 
-### Page 3: Customer Performance
+### 3. Customer performance
 
-Explores customer distribution, purchasing contribution and engagement patterns.
-
-Key analysis:
+Customer contribution and engagement analysis:
 - Customer-related KPIs
 - Customer distribution by state
-- Revenue contribution by geographical region
+- Revenue contribution by geography
 - Customer segmentation by homeownership
-- Average revenue per customer across membership types
+- Average revenue per customer by membership type
 - Monthly active customer trends
 - Top 10 customers by revenue
 - Revenue analysis by gender and age group
-- Membership contribution through treemap visualisation
+- Membership contribution
 
-## 5. Interactive Features
+## Interactive features
 
-- Sidebar-based page navigation
+- Sidebar-based navigation
 - Bookmark-driven Revenue Analysis and Profitability Analysis views
 - Interactive slicers and filters
 - Clear Filters functionality
-- Drill-down and exploration through analytical visuals
+- Drill-down and visual exploration
 
-## 6. Technical Skills Demonstrated
+## Tools and techniques
 
-- Data cleaning and transformation using Power Query
-- Data modelling and relationship management
-- DAX measures and business calculations
-- KPI development and analytical reporting
-- Data segmentation and trend analysis
-- Interactive dashboard design
-- Business-focused data storytelling
+- **Power BI** for interactive reporting
+- **Power Query** for data cleaning and transformation
+- **DAX** for measures and business calculations
+- **Data modelling** and relationship management
+- **Bookmarks** for alternate analytical views
+- KPI development, segmentation and trend analysis
 
-## 7. Business Value
+## Business value
 
-The dashboard provides a structured view of retail performance and enables users to:
+The dashboard helps users identify high-performing products and customer groups, understand revenue and profitability contribution, compare geographic performance and investigate customer behaviour.
 
-- Identify high-performing products and customer segments
-- Understand revenue and profitability contribution
-- Explore customer behaviour across demographic and membership categories
-- Compare performance across geographical regions
-- Monitor trends and investigate potential business opportunities
+## Project file
 
-## 8. Project Status
+Download `satzz store report.pbix` from this repository and open it using Power BI Desktop to explore the report.
 
-Completed
+## Project status
 
-This project represents my second portfolio project as I continue developing my skills in Data Analytics and Business Intelligence.
+Completed portfolio project.
 
 ---
 
-**Developed using:** Microsoft Power BI | Power Query | DAX
-
-**Portfolio:** BI 02 - Satzz Store
+Developed as part of my Data Analytics and Business Intelligence portfolio.
